@@ -1,0 +1,101 @@
+{
+  "corpora": {
+    "Tolstoy": "https://raw.githubusercontent.com/nevmenandr/word2vec-russian-novels/master/books_before/WarAndPeace.txt",
+    "Dostoevsky": "https://raw.githubusercontent.com/simonwiles/Digital-Dostoevsky-corpus/refs/heads/main/%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20-%20Proofed.txt"
+  },
+  "method": "Multinomial Naive Bayes",
+  "alpha": 1.0,
+  "vocab_size": 39297,
+  "train_sentences_per_author": 8585,
+  "test_sentences_per_author": 2147,
+  "accuracy": 0.8809967396367023,
+  "balanced_accuracy": 0.8809967396367024,
+  "confusion_matrix": {
+    "Толстой": {
+      "Толстой": 1802,
+      "Достоевский": 345
+    },
+    "Достоевский": {
+      "Толстой": 166,
+      "Достоевский": 1981
+    }
+  },
+  "metrics_by_author": {
+    "Толстой": {
+      "precision": 0.915650406504065,
+      "recall": 0.8393106660456451,
+      "f1": 0.8758201701093561,
+      "correct": 1802,
+      "total": 2147
+    },
+    "Достоевский": {
+      "precision": 0.851676698194325,
+      "recall": 0.9226828132277597,
+      "f1": 0.8857589984350548,
+      "correct": 1981,
+      "total": 2147
+    }
+  },
+  "sample_predictions": [
+    {
+      "actual": "Толстой",
+      "predicted": "Толстой",
+      "correct": true,
+      "sentence": "я только хотела знать ваше мнение и анна павловна отпустила пьера"
+    },
+    {
+      "actual": "Толстой",
+      "predicted": "Толстой",
+      "correct": true,
+      "sentence": "можно было вынуть немного вещей но наташа хотела настоять на своем"
+    },
+    {
+      "actual": "Толстой",
+      "predicted": "Достоевский",
+      "correct": false,
+      "sentence": "так точно-с и у папеньки в кабинете светится"
+    },
+    {
+      "actual": "Толстой",
+      "predicted": "Толстой",
+      "correct": true,
+      "sentence": "но не говоря уже о противоречии историков о том какие эти условия допустив даже что существует одна общая всем программа этих условий мы найдем что исторические факты почти всегда противоречат"
+    },
+    {
+      "actual": "Толстой",
+      "predicted": "Толстой",
+      "correct": true,
+      "sentence": "он не мог договорить и выбежал из комнаты"
+    },
+    {
+      "actual": "Толстой",
+      "predicted": "Толстой",
+      "correct": true,
+      "sentence": "за бориса уже не хочешь выходить замуж"
+    },
+    {
+      "actual": "Толстой",
+      "predicted": "Толстой",
+      "correct": true,
+      "sentence": "денисов назвав себя объявил что имеет сообщить его светлости дело большой важности для блага отечества"
+    },
+    {
+      "actual": "Толстой",
+      "predicted": "Толстой",
+      "correct": true,
+      "sentence": "и в самой глубине души пьер тогда чувствовал что от того отчаяния и тех сомнений было спасение в самом себе"
+    },
+    {
+      "actual": "Толстой",
+      "predicted": "Толстой",
+      "correct": true,
+      "sentence": "его приезд не имел никакого отношения до ее страданий и облегчения их"
+    },
+    {
+      "actual": "Толстой",
+      "predicted": "Толстой",
+      "correct": true,
+      "sentence": "этих приготовлений к войне заключался только в том что николушка ни за что не соглашался оставаться в москве и выжидал только конца отпуска денисова с тем чтобы с ним вместе"
+    }
+  ]
+}
