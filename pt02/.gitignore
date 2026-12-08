@@ -1,0 +1,21 @@
+# Main corpus
+corpus.txt
+
+# Python bonus corpus and tokenized data
+bonus_python_data/
+
+# Intermediate files and caches
+cache/
+
+# Model weights
+*.pt
+
+# Old backups
+backup_full_before_bonus/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Colab
+.ipynb_checkpoints/
