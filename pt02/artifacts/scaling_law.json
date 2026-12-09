@@ -1,0 +1,41 @@
+{
+  "experiment": "Scaling Law",
+  "widths": [
+    64,
+    128,
+    256
+  ],
+  "layers": 4,
+  "heads": 4,
+  "context": 128,
+  "steps": 2000,
+  "batch": 32,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "vocab_size": 1534,
+  "bpe_merges": 1500,
+  "device": "cuda",
+  "results": [
+    {
+      "width": 64,
+      "n_params": 406142,
+      "initial_val_loss": 7.346803188323975,
+      "final_val_loss": 4.704932308197021,
+      "minutes": 0.8987064162890116
+    },
+    {
+      "width": 128,
+      "n_params": 1203966,
+      "initial_val_loss": 7.362986278533936,
+      "final_val_loss": 4.332151889801025,
+      "minutes": 0.6752726793289184
+    },
+    {
+      "width": 256,
+      "n_params": 3979262,
+      "initial_val_loss": 7.379234981536865,
+      "final_val_loss": 4.323927497863769,
+      "minutes": 1.582985806465149
+    }
+  ]
+}

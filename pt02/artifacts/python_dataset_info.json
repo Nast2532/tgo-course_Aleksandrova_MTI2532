@@ -1,0 +1,12 @@
+{
+  "repository": "python/cpython",
+  "branch": "3.13",
+  "corpus_bytes": 3168563,
+  "train_units": 896950,
+  "val_units": 72595,
+  "train_tokens": 1222580,
+  "val_tokens": 102130,
+  "vocab_size": 1673,
+  "bpe_merges": 1500,
+  "bpe_minutes": 0.33081008195877076
+}

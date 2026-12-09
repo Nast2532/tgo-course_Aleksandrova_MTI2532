@@ -1,0 +1,59 @@
+{
+  "model": "TinyTransformer",
+  "samples": [
+    {
+      "step": 0,
+      "prompt": "def ",
+      "text": "def al_createUБosPythonx00kvclosed(?|TypepyFalseallowQUeqwTrcalconnectionUCCE0000ChecNotImplemeninterpvenàsvaronectsockinterm_tempampleorderoutbleвlabValueErrormain__16input__oregenposi0000envifl__channelstions4out`ineg_ke𝔢be  lambоereσle_βTTversionutfcepreresul    dError",
+      "generated_tokens": 80
+    },
+    {
+      "step": 100,
+      "prompt": "def ",
+      "text": "def = self.assertEqual(self.replace(self.check__is_enle_assertIsNone(self.assertTrue(self.potwo, =(self)\n\n        self.zip_context):\n\n        self.start\")\n\n        self.assertEqualskeyltrel8')\n\n        'spam.fro_trmap')\n        # self.N",
+      "generated_tokens": 80
+    },
+    {
+      "step": 500,
+      "prompt": "def ",
+      "text": "def x', 10, 1)\n        self.assertEqual(self.assertEqual(result.format(range(2, obj), 1, -list, push=%x)\n        self.items(), shape= parse_ex)\n\n\n        self.assertIs(len(m, result)\n        self.assertEqual(len(",
+      "generated_tokens": 80
+    },
+    {
+      "step": 1000,
+      "prompt": "def ",
+      "text": "def test_hs(self):\n        if len(self): == str(main) == 1:\n            return 1\n        raise ValueError\n        return [0:1]\n    def __ante__(self, args):\n        return repr(msg)\n    def test_iter__(self):\n        return",
+      "generated_tokens": 80
+    },
+    {
+      "step": 2000,
+      "prompt": "def ",
+      "text": "def test_wait_():\n        # authroution for the subinterpreters bound thread as the wait_threading_state.\n        # wait state are the only to cleanly the\n        p = wait()\n        shaps = get_lock()\n        child_",
+      "generated_tokens": 80
+    },
+    {
+      "step": 2000,
+      "prompt": "def ",
+      "text": "def test_ias_w_nowask(self):\n        with self.assertRaisesRegex(RuntimeError, 'requires 'manager {\n            generator={capture}.{x} in {1}\"\n        with squeezer()}\"\n        with self.assertRaisesRegex(OSError, 'BancelledError'):\n",
+      "generated_tokens": 80
+    },
+    {
+      "step": 2000,
+      "prompt": "class ",
+      "text": "class B(B(Base):\n    pass\n\nclass MyDFoo(unittest.TestCase):\n    def test_man_dx(self):\n        class A(B):\n            def x(x):\n                return 2\n            return 1\n        async with self.assertRaisesRegex(SyntaxError, lambda",
+      "generated_tokens": 80
+    },
+    {
+      "step": 2000,
+      "prompt": "import ",
+      "text": "import time.time on, invo_start time\n    if not start_time:\n        return 1\n    return times, nio\n    # Set not not be also dered\n    if not not closed:\n        pat = \"bootobject' ",
+      "generated_tokens": 80
+    },
+    {
+      "step": 2000,
+      "prompt": "    if ",
+      "text": "    if isinstance(cls, id):\n        return (id('i'))\n    elif e == '_'processes':\n        raise NotImplementedError('int')\n    @classmethod\n    def _test_items(cls, obj):\n        obj = cls.partial(capture, *, state=True)\n        ",
+      "generated_tokens": 80
+    }
+  ]
+}
